@@ -1,0 +1,1 @@
+A comprehensive and interactive analysis of Supply Chain Data performed using Power BI, showcasing key performance indicators (KPIs), demand trends, inventory insights, supplier performance metrics, and logistics efficiency through dynamic dashboards for data-driven decision-making and operational excellence.
